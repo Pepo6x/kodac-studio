@@ -1,0 +1,27 @@
+/* Kodac Studio Global Styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  direction: rtl;
+  background-color: #000;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+
+a {
+  color: #ffcc00;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.card {
+  background: #111;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+}
